@@ -16,8 +16,8 @@
 class Dog < Formula
   desc "Command-line DNS client with colourful output, DoT, DoH and JSON"
   homepage "https://github.com/l1a/dog"
-  url "https://github.com/l1a/dog/archive/refs/tags/v0.9.8.tar.gz"
-  sha256 "485d4160e8cfd0cd4c4791647dc96091cd48b42ef5c27c9cfbf5125a062c76ec"
+  url "https://github.com/l1a/dog/archive/refs/tags/v0.9.9.tar.gz"
+  sha256 "a32f60c8bf71003302aa35027a44b6c2fd976af40a84ba9af6fad57aeb1458d0"
   license "GPL-3.0-or-later"
   head "https://github.com/l1a/dog.git", branch: "master"
 
